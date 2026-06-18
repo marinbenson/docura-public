@@ -1,8 +1,8 @@
-# Docura
+# Enfacta
 
-Download the latest version of Docura below.
+Download the latest version of Enfacta below.
 
-Docura is a local AI workspace that helps you analyse and query your documents securely.
+Enfacta is a local AI workspace that helps you analyse and query your documents securely.
 
 For more information, visit:
-https://docuraai.com
+https://enfacta.ai
